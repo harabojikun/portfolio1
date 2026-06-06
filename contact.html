@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MATSUMI PORTFOLIO</title>
+
+  <!-- OGP -->
+
+
+  <!-- favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <!-- iPhoneで共有→ホーム画面に追加したときにキレイになる -->
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nova+Slim&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  <header id="top" class="header">
+    <div class="inner header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="images/logo.png" alt="ロゴ MATSUMI PORTFOLIO" class="logo">
+      </a>
+    </div>
+  </header>
+  <main>
+    <section class="contact-page">
+      <div class="inner contact-page-inner">
+
+        <h1 class="contact-page-title">おといあわせ</h1>
+
+        <!-- <form class="contact-form" action="#" method="post">
+          <p class="form-note">※すべて必須項目です</p>
+
+          <div class="form-item">
+            <label for="name">お名前（ニックネーム可）</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+
+          <div class="form-item">
+            <label for="email">メールアドレス</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-item">
+            <label for="message">お問い合わせ内容</label>
+            <textarea id="message" name="message" rows="8" placeholder="お気軽にご記入ください。" required></textarea>
+          </div>
+
+          <div class="privacy">
+            <h3 class="privacy-title">個人情報について</h3>
+            <p class="privacy-text">
+              お預かりした個人情報は、お問い合わせへの対応および業務連絡の目的のみに使用し、
+              ご本人の許可なく第三者へ開示することはありません。
+            </p>
+          </div>
+
+          <div class="form-btn">
+            <button type="submit">そうしん</button>
+          </div>
+        </form> -->
+
+        <form class="contact-form" id="contactForm"
+          action="https://docs.google.com/forms/d/e/1FAIpQLSfloA3nBf0-BHGMaiPdFlG1Ar_I9vTOHA1qMT4fZAiDgbFfTg/formResponse"
+          method="post">
+
+          <p class="form-note">※すべて必須項目です</p>
+
+          <div class="form-item">
+            <label for="name">お名前（ニックネーム可）</label>
+            <input type="text" id="name" name="entry.349452239" required>
+          </div>
+
+          <div class="form-item">
+            <label for="email">メールアドレス</label>
+            <input type="email" id="email" name="entry.401342734" required>
+          </div>
+
+          <div class="form-item">
+            <label for="message">お問い合わせ内容</label>
+            <textarea id="message" name="entry.1761183659" rows="8" placeholder="お気軽にご記入ください。" required></textarea>
+          </div>
+
+          <div class="privacy">
+            <h3 class="privacy-title">個人情報について</h3>
+            <p class="privacy-text">
+              お預かりした個人情報は、お問い合わせへの対応および業務連絡の目的のみに使用し、
+              ご本人の許可なく第三者へ開示することはありません。
+            </p>
+          </div>
+
+          <div class="form-btn">
+            <button type="submit">そうしん</button>
+          </div>
+
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="inner footer-inner">
+      <p class="copyright">©2026 matsumi portfolio</p>
+    </div>
+  </footer>
+
+
+
+  <!-- コンタクトフォームのJSだけここに書いた -->
+  <script>
+    const form = document.getElementById('contactForm');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const formData = new FormData(form);
+
+      fetch(form.action, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: formData
+      })
+        .then(() => {
+          window.location.href = 'thanks.html';
+        })
+        .catch(() => {
+          alert('送信に失敗しました。時間をおいて再度お試しください。');
+        });
+    });
+  </script>
+
+
+</body>

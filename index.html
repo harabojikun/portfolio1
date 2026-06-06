@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>松見範子｜Webデザイナー・ポートフォリオ</title>
+  <meta name="description"
+    content="横浜を拠点に活動するWebデザイナー松見範子のポートフォリオサイトです。STUDIO、WordPress、HTML/CSSを使ったホームページ制作・LP制作を行っています。">
+
+
+  <!-- OGP -->
+  <meta property="og:title" content="松見範子｜Webデザイナー・ポートフォリオ">
+  <meta property="og:description" content="STUDIO・WordPress・HTML/CSSでホームページ制作・LP制作を行うWebデザイナー松見範子のポートフォリオです。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://harabojikun.github.io/portfolio/">
+  <meta property="og:image" content="https://harabojikun.github.io/portfolio/images/ogp.png">
+  <meta property="og:site_name" content="MATSUMI PORTFOLIO">
+
+
+  <!-- favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <!-- iPhoneで共有→ホーム画面に追加したときにキレイになる -->
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nova+Slim&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  <header id="top" class="header">
+    <div class="inner header-inner">
+      <a href="index.html" class="header-logo">
+        <img src="images/logo.png" alt="ロゴ MATSUMI PORTFOLIO" class="logo">
+      </a>
+      <a href="contact.html" class="contact-btn">
+        <span class="matsumi">まつみ</span>に連絡する
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ファーストビュー -->
+    <section id="hero" class="hero">
+      <div class="inner fv-inner">
+        <h1>Matsumi Portfolio</h1>
+        <p class="hero-subcopy">お店やブランドの魅力を伝える<br>
+          丁寧なWeb制作</p>
+      </div>
+
+      <!-- チラ見せ画像 -->
+      <!-- <div class="hero-works-preview">
+        <img src="images/work1.png" alt="フラワーアレンジメントサイト">
+      </div> -->
+
+      <!-- ナビイラスト -->
+      <div class="hero-nav">
+
+        <a href="#works" class="hero-link works-link">
+          <span class="hero-label">つくったもの</span>
+          <span class="circle"></span>
+        </a>
+
+        <a href="#about" class="hero-link about-link">
+          <span class="hero-label">わたしとは</span>
+          <span class="circle"></span>
+        </a>
+      </div>
+    </section>
+
+
+
+    <!-- フォー・ユーセクションこんな方に-->
+    <section id="for-you">
+      <div class="inner for-you-inner">
+
+        <h2 class="section-title">こんなかたに</h2>
+
+        <ul class="for-list">
+          <li>お店やブランドのサイトを作りたい方</li>
+          <li>やさしく温かみのあるデザインが好きな方</li>
+          <li>初めてホームページを作る方</li>
+          <li>丁寧に相談しながら制作を進めたい方</li>
+          <li>ご予算を抑えながら、必要な内容で制作したい方</li>
+        </ul>
+
+      </div>
+    </section>
+
+
+
+    <!-- サービスセクション できること-->
+    <section id="service">
+      <div class="inner service-inner">
+        <h2 class="section-title service-title">できること</h2>
+
+        <div class="service-grid">
+
+          <!-- DESIGN -->
+
+          <div class="service-card">
+            <div class="service-left">
+              <div class="service-head">
+                <img src="images/icon-design.png" class="service-icon" alt="デザインのアイコン">
+                <h3 class="service-en">DESIGN</h3>
+              </div>
+              <p class="service-label">デザイン</p>
+            </div>
+
+            <div class="service-right">
+              <div class="service-tags">
+                <span>Photoshop</span>
+                <span>Figma</span>
+              </div>
+
+              <p class="service-text">
+                ユーザー目線を大切にし、UI/UXを意識した設計からデザインまで一貫して行っています。
+                見た目の美しさだけでなく、「伝わる」「使いやすい」デザインを心がけています。
+              </p>
+            </div>
+
+          </div>
+
+          <!-- CODING -->
+          <div class="service-card">
+            <div class="service-left">
+              <div class="service-head">
+                <img src="images/icon-coding.png" class="service-icon" alt="コーディングのアイコン">
+                <h3 class="service-en">CODING</h3>
+              </div>
+              <p class="service-label">コーディング</p>
+            </div>
+            <div class="service-right">
+              <div class="service-tags">
+                <span>HTML/CSS/JavaScript</span>
+                <span>WordPress</span>
+              </div>
+
+              <p class="service-text">
+                HTML / CSS によるコーディングに対応しています。<br>
+                JavaScriptを使ったスライダーやスクロール連動など、簡単な動きの実装も可能です。<br>
+                WordPressサイト制作やテーマカスタマイズにも対応しています。
+              </p>
+            </div>
+
+          </div>
+
+          <!-- 対応できること -->
+          <div class="service-wide-card">
+            <div class="service-wide-head">
+              <img src="images/icon-support.png" alt="サポートのアイコン" class="service-icon service-icon-wide">
+              <h3 class="service-wide-title">対応できること</h3>
+            </div>
+
+            <div class="service-wide-list-wrap">
+              <ul class="service-wide-list">
+                <li>コーポレートサイト</li>
+                <li>ブランドサイト</li>
+                <li>LP（ランディングページ）</li>
+              </ul>
+
+              <ul class="service-wide-list">
+                <li>WordPressサイト制作</li>
+                <li>バナー制作</li>
+                <li>チラシ・パンフレット</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+    <!-- ワークスセクション -->
+    <section id="works" class="">
+      <div class="inner works-inner">
+        <h2 class="section-title works-title">つくったもの</h2>
+
+        <ul class="works-list">
+          <li class="works-item">
+            <a href="works/work1.html" class="works-card">
+              <div class="works-image">
+                <img src="images/work1.png" alt="フラワーアレンジメントサイト">
+              </div>
+              <div class="works-meta">
+                <span class="works-type">Webサイト</span>
+                <span class="works-category">クライアントワーク</span>
+              </div>
+              <p class="works-name">flower arrangement KURIさま</p>
+            </a>
+          </li>
+
+          <li class="works-item">
+            <a href="works/work2.html" class="works-card">
+              <div class="works-image">
+                <img src="images/work2.png" alt="MATSUMI PORTFOLIO">
+              </div>
+              <div class="works-meta">
+                <span class="works-type">Webサイト</span>
+                <span class="works-category">オリジナル制作</span>
+                <!-- <span class="works-skill">デザイン｜コーディング</span> -->
+              </div>
+              <p class="works-name">女性起業家向けサポートサイト制作（WordPress／SWELL）</p>
+            </a>
+          </li>
+          <li class="works-item">
+            <a href="works/work3.html" class="works-card">
+              <div class="works-image">
+                <img src="images/work3.png" alt="キャンプファイヤーサイト">
+              </div>
+              <div class="works-meta">
+                <span class="works-type">クラファンページ制作</span>
+                <span class="works-category">クライアントワーク</span>
+                <!-- <span class="works-skill">デザイン</span> -->
+              </div>
+              <p class="works-name">Hiromitu Takashimaさま</p>
+            </a>
+          </li>
+          <li class="works-item">
+            <a href="works/work4.html" class="works-card">
+              <div class="works-image">
+                <img src="images/work4.png" alt="探偵軸所サイト">
+              </div>
+              <div class="works-meta">
+                <span class="works-type">LP</span>
+                <span class="works-category">クライアントワーク</span>
+              </div>
+              <p class="works-name">探偵事務所さま</p>
+            </a>
+          </li>
+
+          <li class="works-item">
+            <a href="works/work5.html" class="works-card">
+              <div class="works-image">
+                <img src="images/work5.png" alt="台湾茶のECサイト">
+              </div>
+              <div class="works-meta">
+                <span class="works-type">Webサイト</span>
+                <span class="works-category">オリジナル制作</span>
+                <!-- <span class="works-skill">デザイン</span> -->
+              </div>
+              <p class="works-name">台湾茶のECサイト</p>
+            </a>
+          </li>
+          <li class="works-item">
+            <a href="works/work6.html" class="works-card">
+              <div class="works-image">
+                <img src="images/work6.png" alt="建設会社サイト">
+              </div>
+              <div class="works-meta">
+                <span class="works-type">Webサイト</span>
+                <span class="works-category">オリジナル制作</span>
+                <!-- <span class="works-skill">デザイン｜コーディング</span> -->
+              </div>
+              <p class="works-name">建設会社サイト</p>
+            </a>
+          </li>
+          <li class="works-item">
+            <a href="works/work7.html" class="works-card">
+              <div class="works-image">
+                <img src="images/work7.png" alt="大人カフェサイト">
+              </div>
+              <div class="works-meta">
+                <span class="works-type">Webサイト</span>
+                <span class="works-category">オリジナル制作</span>
+                <!-- <span class="works-skill">デザイン｜コーディング</span> -->
+              </div>
+              <p class="works-name">大人カフェサイト</p>
+            </a>
+          </li>
+          <li class="works-item">
+            <a href="works/work8.html" class="works-card">
+              <div class="works-image">
+                <img src="images/work8.png" alt="オンライン検定LP">
+              </div>
+              <div class="works-meta">
+                <span class="works-type">LP</span>
+                <span class="works-category">オリジナル制作</span>
+                <!-- <span class="works-skill">デザイン</span> -->
+              </div>
+              <p class="works-name">オンライン検定LP</p>
+            </a>
+          </li>
+          <li class="works-item">
+            <a href="works/work9.html" class="works-card">
+              <div class="works-image">
+                <img src="images/work9.png" alt="京都カフェサイト">
+              </div>
+              <div class="works-meta">
+                <span class="works-type">Webサイト</span>
+                <span class="works-category">オリジナル制作</span>
+                <!-- <span class="works-skill">デザイン</span> -->
+              </div>
+              <p class="works-name">京都カフェサイト</p>
+            </a>
+          </li>
+        </ul>
+
+
+        <!-- 横に流れる作品集 -->
+        <div class="works-banner">
+          <h2 class="section-title banner-title">バナーいろいろ</h2>
+          <div class="works-scroll">
+
+            <ul class="works-scroll-list">
+
+              <!-- 1セット目 -->
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner1.png"
+                  data-alt="バナー制作 1">
+                  <div class="works-image">
+                    <img src="images/banner1.png" alt="バナー制作 1">
+                  </div>
+                </button>
+                <p class="works-scroll-name">採用促進バナーデザイン【架空】</p>
+
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner2.png"
+                  data-alt="バナー制作 2">
+                  <div class="works-image">
+                    <img src="images/banner2.png" alt="バナー制作 2">
+                  </div>
+                </button>
+                <p class="works-scroll-name">お米のパッケージデザイン</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner3.png"
+                  data-alt="バナー制作 3">
+                  <div class="works-image">
+                    <img src="images/banner3.png" alt="バナー制作 3">
+                  </div>
+                </button>
+                <p class="works-scroll-name">子ども食堂支援の広報チラシデザイン</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner4.png"
+                  data-alt="バナー制作 4">
+                  <div class="works-image">
+                    <img src="images/banner4.png" alt="バナー制作 4">
+                  </div>
+                </button>
+                <p class="works-scroll-name">帽子掛けフックの商品訴求バナーデザイン１【架空】</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner5.png"
+                  data-alt="バナー制作 5">
+                  <div class="works-image">
+                    <img src="images/banner5.png" alt="バナー制作 5">
+                  </div>
+                </button>
+                <p class="works-scroll-name">帽子掛けフックの商品訴求バナーデザイン２【架空】</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner6.png"
+                  data-alt="バナー制作 6">
+                  <div class="works-image">
+                    <img src="images/banner6.png" alt="バナー制作 6">
+                  </div>
+                </button>
+                <p class="works-scroll-name">帽子掛けフックの商品訴求バナーデザイン３【架空】</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner7.png"
+                  data-alt="バナー制作 7">
+                  <div class="works-image">
+                    <img src="images/banner7.png" alt="バナー制作 7">
+                  </div>
+                </button>
+                <p class="works-scroll-name">季節ギフトバナーデザイン【架空】</p>
+              </li>
+
+              <!-- 2セット目 -->
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner1.png"
+                  data-alt="バナー制作 1">
+                  <div class="works-image">
+                    <img src="images/banner1.png" alt="バナー制作 1">
+                  </div>
+                </button>
+                <p class="works-scroll-name">採用促進バナーデザイン【架空】</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner2.png"
+                  data-alt="バナー制作 2">
+                  <div class="works-image">
+                    <img src="images/banner2.png" alt="バナー制作 2">
+                  </div>
+                </button>
+                <p class="works-scroll-name">お米のパッケージデザイン</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner3.png"
+                  data-alt="バナー制作 3">
+                  <div class="works-image">
+                    <img src="images/banner3.png" alt="バナー制作 3">
+                  </div>
+                </button>
+                <p class="works-scroll-name">子ども食堂支援の広報チラシデザイン</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner4.png"
+                  data-alt="バナー制作 4">
+                  <div class="works-image">
+                    <img src="images/banner4.png" alt="バナー制作 4">
+                  </div>
+                </button>
+                <p class="works-scroll-name">帽子掛けフックの商品訴求バナーデザイン１【架空】</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner5.png"
+                  data-alt="バナー制作 5">
+                  <div class="works-image">
+                    <img src="images/banner5.png" alt="バナー制作 5">
+                  </div>
+                </button>
+                <p class="works-scroll-name">帽子掛けフックの商品訴求バナーデザイン２【架空】</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner6.png"
+                  data-alt="バナー制作 6">
+                  <div class="works-image">
+                    <img src="images/banner6.png" alt="バナー制作 6">
+                  </div>
+                </button>
+                <p class="works-scroll-name">帽子掛けフックの商品訴求バナーデザイン３【架空】</p>
+              </li>
+
+              <li class="works-scroll-item">
+                <button class="works-card--scroll js-work-open" type="button" data-image="images/banner7.png"
+                  data-alt="バナー制作 7">
+                  <div class="works-image">
+                    <img src="images/banner7.png" alt="バナー制作 7">
+                  </div>
+                </button>
+                <p class="works-scroll-name">季節ギフトバナーデザイン【架空】</p>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+
+
+
+      </div>
+    </section>
+
+
+
+
+
+    <!-- プロセスセクション -->
+    <section id="process" class="process">
+      <div class="inner process-inner">
+        <h2 class="section-title process-title">すすみかた</h2>
+
+        <div class="process-line"></div>
+
+        <div class="process-slider">
+          <button class="process-nav process-prev" aria-label="前へ">
+            <span class="process-nav-circle"></span>
+          </button>
+
+          <div class="process-viewport">
+            <ul class="process-track">
+              <li class="process-step is-active">
+                <div class="process-step-head">
+                  <span class="process-number">1</span>
+                  <h3 class="process-step-title">お問い合わせ</h3>
+                </div>
+                <p class="process-step-text">
+                  まずはメールでお気軽にご相談ください
+                </p>
+              </li>
+
+              <li class="process-step">
+                <div class="process-step-head">
+                  <span class="process-number">2</span>
+                  <h3 class="process-step-title">ヒアリング</h3>
+                </div>
+                <p class="process-step-text">
+                  ご希望や目的をお伺いします
+                </p>
+              </li>
+
+              <li class="process-step">
+                <div class="process-step-head">
+                  <span class="process-number">3</span>
+                  <h3 class="process-step-title">デザイン制作</h3>
+                </div>
+                <p class="process-step-text">
+                  サイトのデザインをご提案します
+                </p>
+              </li>
+
+              <li class="process-step">
+                <div class="process-step-head">
+                  <span class="process-number">4</span>
+                  <h3 class="process-step-title">コーディング</h3>
+                </div>
+                <p class="process-step-text">
+                  デザインをもとにサイトを制作します
+                </p>
+              </li>
+
+              <li class="process-step">
+                <div class="process-step-head">
+                  <span class="process-number">5</span>
+                  <h3 class="process-step-title">公開・完成後</h3>
+                </div>
+                <p class="process-step-text">
+                  サーバーへアップして公開します
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <button class="process-nav process-next" aria-label="次へ">
+            <span class="process-nav-circle"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- プライスセクション -->
+    <section id="price" class="price">
+      <div class="inner price-inner">
+        <h2 class="section-title price-title">めやす</h2>
+
+        <div class="price-grid">
+          <div class="price-item">
+            <p class="price-item-title">ホームページ制作</p>
+            <p class="price-item-value">110,000<span class="yen">円</span>〜</p>
+          </div>
+
+          <div class="price-item">
+            <p class="price-item-title">ランディングページ制作</p>
+            <p class="price-item-value">110,000<span class="yen">円</span>〜</p>
+          </div>
+
+          <div class="price-item">
+            <p class="price-item-title">バナー・画像制作</p>
+            <p class="price-item-value">5,500<span class="yen">円</span>〜</p>
+          </div>
+        </div>
+
+        <div class="price-bottom">
+          <div class="price-note">
+            <p>*ご予算に合わせたご提案も可能です。</p>
+            <p>*すべて税込価格です。内容やボリュームによりお見積りいたします。</p>
+          </div>
+
+          <a href="contact.html" class="contact-btn price-contact-btn">
+            <span class="matsumi">まつみ</span>に連絡する
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- アバウトセクション -->
+    <section id="about" class="about">
+      <div class="inner about-inner">
+
+        <h2 class="section-title about-title">わたしとは</h2>
+
+        <div class="about-content">
+
+          <div class="about-image">
+            <img src="images/about.png" alt="プロフィール写真">
+          </div>
+
+          <div class="about-text">
+
+            <p class="about-lead">
+              三重県出身。横浜在住。
+            </p>
+
+            <ul class="about-list">
+              <li>半導体材料メーカーにて感光性樹脂の測定・品質管理を担当</li>
+              <li>韓国・台湾に約7年間滞在し、異文化の中で生活</li>
+              <li>2025年よりフリーランスWebデザイナーとして活動</li>
+            </ul>
+
+            <p>
+              理系職で培った正確さと、海外生活で広がった視点を活かし、<br>
+              丁寧で誠実なものづくりを大切にしています。
+            </p>
+
+            <p>
+              料理やDIY、書道が好きで、
+              余白やバランスの美しさを大切にしています。
+              現在は自宅の壁に漆喰を塗ることに挑戦中。
+            </p>
+
+            <p class="about-message">
+              お客様の想いやご状況に寄り添い、<br>
+              無理のないご提案で、安心してお任せいただける制作を大切にしています。
+            </p>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- コンタクトセクション -->
+    <section id="contact" class="contact">
+      <div class="inner contact-inner">
+
+        <div class="thanks-message">
+
+          <img src="images/logo.png" alt="ロゴ MATSUMI PORTFOLIO" class="thanks-logo">
+
+          <p class="thanks-message-main">
+            <span class="line1">ご覧いただき</span>
+            <span class="line2">ありがとうございました。</span>
+          </p>
+
+          <p class="thanks-message-sub">
+            Webサイト制作のご相談など<br>
+            お気軽にお問い合わせください。
+          </p>
+
+        </div>
+
+        <div class="contact-divider js-fade-up"></div>
+
+        <div class="footer-nav-wrap">
+          <nav class="footer-nav js-fade-up" aria-label="フッターナビゲーション">
+            <ul class="footer-nav-list">
+              <li><a href="#for-you">こんなかたに</a></li>
+              <li><a href="#service">できること</a></li>
+              <li><a href="#works">つくったもの</a></li>
+            </ul>
+
+            <ul class="footer-nav-list">
+              <li><a href="#process">すすみかた</a></li>
+              <li><a href="#price">めやす</a></li>
+              <li><a href="#about">わたしとは</a></li>
+            </ul>
+          </nav>
+
+          <a href="contact.html" class="contact-btn footer-contact-btn js-fade-up">
+            <span class="matsumi">まつみ</span>に連絡する
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="inner footer-inner">
+      <p class="copyright">©2026 matsumi portfolio</p>
+    </div>
+  </footer>
+
+  <a href="#top" class="to-top" aria-label="トップへ戻る">
+    とっぷへ
+  </a>
+
+
+
+  <!-- バナーの横流れ画像を拡大する -->
+  <div class="work-modal" id="workModal" aria-hidden="true">
+    <div class="work-modal-overlay js-modal-close"></div>
+
+    <div class="work-modal-content" role="dialog" aria-modal="true" aria-label="作品の拡大表示">
+      <button class="work-modal-close js-modal-close" type="button" aria-label="閉じる">×</button>
+      <img class="work-modal-image" src="" alt="">
+    </div>
+  </div>
+  <script src="js/process.js"></script>
+
+</body>
+
+</html>
